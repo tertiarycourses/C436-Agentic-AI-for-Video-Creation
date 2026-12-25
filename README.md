@@ -19,7 +19,7 @@
 | Programme | Non-WSQ (commercial short course) |
 | Duration | 2 days · 15 instructional hours (9:30 AM – 5:30 PM) |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/agentic-ai-for-video-creation.html) |
-| Edition | v4.0 · Claude + Higgsfield edition · 9 Nov 2026 |
+| Edition | v4.1 · Claude + Higgsfield edition · 25 Dec 2026 |
 
 ---
 
@@ -57,6 +57,21 @@ Seven connected labs: each one starts from what the last one produced. Open [lab
 
 Each lab folder holds a README (PDF), `prompts.html` with one-click copy, `prompts.pdf`, mock assets (so the lab still runs if credits run out) and `evidence/checklist.pdf`.
 
+## Download LahLah Video and LahLah Drama
+
+LahLah Video is the editor for this course. Prompt C in Lab 1 asks Claude to install it; use these links to install it by hand. LahLah Drama is optional: it plans a vertical micro drama (story, scripts, shots, storyboard and prompts) and hands the plan to LahLah Video for editing. LahLah Drama needs macOS 13 or later, or Windows 10 or 11. Both apps are free. The buttons are also on slide 57.
+
+- LahLah Video, Mac, M1 chip or newer: [Download LahLahVideo_aarch64.dmg](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_aarch64.dmg)
+- LahLah Video, Mac, Intel chip: [Download LahLahVideo_x64.dmg](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_x64.dmg)
+- LahLah Video, Windows 10 or 11: [Download LahLahVideo_x64-setup.exe](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_x64-setup.exe)
+- LahLah Video, source code and help: [https://github.com/alfredang/LahLahVideo](https://github.com/alfredang/LahLahVideo)
+- LahLah Drama, Mac, M1 chip or newer: [Download LahLahDrama_aarch64.dmg](https://github.com/alfredang/LahLahDrama/releases/latest/download/LahLahDrama_aarch64.dmg)
+- LahLah Drama, Mac, Intel chip: [Download LahLahDrama_x64.dmg](https://github.com/alfredang/LahLahDrama/releases/latest/download/LahLahDrama_x64.dmg)
+- LahLah Drama, Windows 10 or 11: [Download LahLahDrama_x64-setup.exe](https://github.com/alfredang/LahLahDrama/releases/latest/download/LahLahDrama_x64-setup.exe)
+- LahLah Drama, source code and help: [https://github.com/alfredang/LahLahDrama](https://github.com/alfredang/LahLahDrama)
+
+If your computer warns you on first start: on a Mac open System Settings > Privacy & Security and click Open Anyway; on Windows click More info, then Run anyway.
+
 ## Course Toolkit
 
 | Category | Details |
@@ -73,7 +88,7 @@ The Higgsfield sign-up link on the labs home page is the trainer's affiliate lin
 
 | File | What it is |
 |---|---|
-| [Slides (PPTX)](<courseware/Agentic AI for Video Creation-v4.0.pptx>) · [PDF](<courseware/Agentic AI for Video Creation-v4.0.pdf>) | The 166-slide deck, v4.0 |
+| [Slides (PPTX)](<courseware/Agentic AI for Video Creation-v4.1.pptx>) · [PDF](<courseware/Agentic AI for Video Creation-v4.1.pdf>) | The 167-slide deck, v4.1 |
 | [Learner Guide (DOCX)](<courseware/LG-Agentic AI for Video Creation.docx>) · [PDF](<courseware/LG-Agentic AI for Video Creation.pdf>) · [Markdown](<LG-Agentic AI for Video Creation.md>) | Every idea and the full step-by-step for every lab |
 | [Lesson Plan (DOCX)](<courseware/LP-Agentic AI for Video Creation.docx>) · [PDF](<courseware/LP-Agentic AI for Video Creation.pdf>) | Timings, slide ranges and methods for both days |
 | [labs/](labs/) | Seven lab folders, the labs home page and the Prompt Builder |

@@ -10,3 +10,12 @@ courseware/archive/
 CLAUDE.md
 build/__pycache__/
 .agents/
+.env
+.env.*
+/.claude/
+assessment/
+/reference/
+archive/
+**/FG-*
+**/AP-*
+* [2-9].*

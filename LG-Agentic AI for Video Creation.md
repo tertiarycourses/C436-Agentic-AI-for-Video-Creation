@@ -1,6 +1,6 @@
 # Agentic AI for Video Creation — Learner Guide
 
-C436 · Version 4.0 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
+C436 · Version 4.1 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
 
 ## How to Use This Guide
 
@@ -43,7 +43,7 @@ Over two days you build the studio in Claude Desktop and take the series from an
 
 ## Topic 1 — Creative Strategy and End-to-End Video Production with Agentic AI
 
-Slides 13–92 · **LO1:** Develop editing strategies and work plans to achieve creative vision.
+Slides 13–93 · **LO1:** Develop editing strategies and work plans to achieve creative vision.
 
 **Knowledge:** Types of quality issues in video content
 
@@ -651,6 +651,21 @@ irm https://raw.githubusercontent.com/alfredang/LahLahVideo/main/install/install
 
 Tip: Rather not type? Lab 1 has a prompt: Claude detects your system, shows you the one command, runs it and checks the window opens.
 
+### Download LahLah Video and LahLah Drama
+
+LahLah Video is the editor for this course. Prompt C in Lab 1 asks Claude to install it; use these links to install it by hand. LahLah Drama is optional: it plans a vertical micro drama (story, scripts, shots, storyboard and prompts) and hands the plan to LahLah Video for editing. LahLah Drama needs macOS 13 or later, or Windows 10 or 11. Both apps are free. The buttons are also on slide 57.
+
+- LahLah Video, Mac, M1 chip or newer: [Download LahLahVideo_aarch64.dmg](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_aarch64.dmg)
+- LahLah Video, Mac, Intel chip: [Download LahLahVideo_x64.dmg](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_x64.dmg)
+- LahLah Video, Windows 10 or 11: [Download LahLahVideo_x64-setup.exe](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_x64-setup.exe)
+- LahLah Video, source code and help: [https://github.com/alfredang/LahLahVideo](https://github.com/alfredang/LahLahVideo)
+- LahLah Drama, Mac, M1 chip or newer: [Download LahLahDrama_aarch64.dmg](https://github.com/alfredang/LahLahDrama/releases/latest/download/LahLahDrama_aarch64.dmg)
+- LahLah Drama, Mac, Intel chip: [Download LahLahDrama_x64.dmg](https://github.com/alfredang/LahLahDrama/releases/latest/download/LahLahDrama_x64.dmg)
+- LahLah Drama, Windows 10 or 11: [Download LahLahDrama_x64-setup.exe](https://github.com/alfredang/LahLahDrama/releases/latest/download/LahLahDrama_x64-setup.exe)
+- LahLah Drama, source code and help: [https://github.com/alfredang/LahLahDrama](https://github.com/alfredang/LahLahDrama)
+
+If your computer warns you on first start: on a Mac open System Settings > Privacy & Security and click Open Anyway; on Windows click More info, then Run anyway.
+
 ### Lab 1 — Set Up Your Claude Video Studio
 
 **The story so far:** Priya has bought the studio a Claude plan and a Higgsfield plan. Before anyone writes a line, you set up the studio once: the skills that hold the studio's know-how, the connector that lets Claude drive Higgsfield, a project for Episode 1, and an editor on your laptop.
@@ -659,13 +674,13 @@ Tip: Rather not type? Lab 1 has a prompt: Claude detects your system, shows you 
 
 **You'll produce:** A Claude project "Kopi & Coins – Ep1 micro-drama (TikTok)" with five skills on, Higgsfield connected, the studio brief in its knowledge, and LahLah Video open on your computer
 
-**Agent:** Claude Desktop — skills, the Higgsfield connector and a project  ·  **Time:** 30 min  ·  **Slides:** 57–62
+**Agent:** Claude Desktop — skills, the Higgsfield connector and a project  ·  **Time:** 30 min  ·  **Slides:** 58–63
 
 **Lab folder:** labs/lab-01-set-up-your-claude-video-studio/ — assets/skills/storytelling.zip, assets/skills/storyboard.zip, assets/skills/video-script.zip, assets/skills/higgsfield-video.zip, assets/skills/platform-publish.zip, assets/project-ep01-setup.pdf, assets/studio-brief.pdf, assets/setup-checklist.pdf
 
 ![Figure](courseware/assets/lg/lab-01-workflow.png)
 
-Figure — Lab 1 workflow (slide 58)
+Figure — Lab 1 workflow (slide 59)
 
 **Why each step matters**
 
@@ -855,13 +870,13 @@ Tip: The agent can draft the review; the producer owns the decisions.
 
 **You'll produce:** 01-idea__brief, 01-idea__script-v1 and 01-idea__script-review saved to the project knowledge
 
-**Agent:** Claude Desktop — the storytelling skill  ·  **Time:** 50 min  ·  **Slides:** 71–77
+**Agent:** Claude Desktop — the storytelling skill  ·  **Time:** 50 min  ·  **Slides:** 72–78
 
 **Lab folder:** labs/lab-02-plan-the-story-with-claude/ — assets/episode-01-idea.pdf, assets/script-review-template.pdf, assets/sample/script-v1.pdf, assets/sample/script-review.pdf
 
 ![Figure](courseware/assets/lg/lab-02-workflow.png)
 
-Figure — Lab 2 workflow (slide 72)
+Figure — Lab 2 workflow (slide 73)
 
 **Why each step matters**
 
@@ -1021,13 +1036,13 @@ A plan that hits its date has three features.
 
 **You'll produce:** 02-storyboard__ep01-approved.html, the asset bible, editing standards and work-plan.csv in the project
 
-**Agent:** Claude Desktop — the storyboard skill and artifacts  ·  **Time:** 60 min  ·  **Slides:** 84–91
+**Agent:** Claude Desktop — the storyboard skill and artifacts  ·  **Time:** 60 min  ·  **Slides:** 85–92
 
 **Lab folder:** labs/lab-03-storyboard-standards-and-work-plan/ — assets/character-bible-template.pdf, assets/storyboard-template.html, assets/editing-standards-template.pdf, assets/work-plan-template.csv, assets/sample/storyboard-approved.html, assets/sample/editing-standards.pdf
 
 ![Figure](courseware/assets/lg/lab-03-workflow.png)
 
-Figure — Lab 3 workflow (slide 85)
+Figure — Lab 3 workflow (slide 86)
 
 **Why each step matters**
 
@@ -1127,7 +1142,7 @@ Episode 1 exists on paper — fully planned.
 
 ## Topic 2 — AI-Assisted Video Editing, Storytelling and Quality Assurance
 
-Slides 93–133 · **LO2:** Assess edited footage to enhance storytelling and ensure technical compliance.
+Slides 94–134 · **LO2:** Assess edited footage to enhance storytelling and ensure technical compliance.
 
 **Knowledge:** Types of solutions to rectify quality issues; Parameters to assess video quality
 
@@ -1308,13 +1323,13 @@ Six habits that turn credits into a usable cut.
 
 **You'll produce:** Higgsfield folder "Kopi & Coins – Ep1 micro-drama (TikTok)" with reference stills, drafts and finals; clips saved as S01-SH01.mp4 …; lahlah-edit.json and captions.srt
 
-**Agent:** Claude Desktop + Higgsfield MCP — the video-script and higgsfield-video skills  ·  **Time:** 75 min  ·  **Slides:** 104–110
+**Agent:** Claude Desktop + Higgsfield MCP — the video-script and higgsfield-video skills  ·  **Time:** 75 min  ·  **Slides:** 105–111
 
 **Lab folder:** labs/lab-04-create-episode-1-in-higgsfield/ — assets/scene-prompts-ep01.pdf, assets/cinematic-effects-cheatsheet.pdf, assets/credit-plan-template.csv, assets/sample/lahlah-edit.json, assets/sample/captions.srt, assets/sample/status-table.pdf
 
 ![Figure](courseware/assets/lg/lab-04-workflow.png)
 
-Figure — Lab 4 workflow (slide 105)
+Figure — Lab 4 workflow (slide 106)
 
 **Why each step matters**
 
@@ -1613,13 +1628,13 @@ ffmpeg -i EP01_v1.mp4 -af loudnorm=print_format=summary -f null -
 
 **You'll produce:** EP01_v1.mp4 and EP01_v2.mp4, a story review, a QC report with values, and a fix log
 
-**Agent:** LahLah Video (or CapCut) + Claude Desktop  ·  **Time:** 80 min  ·  **Slides:** 126–132
+**Agent:** LahLah Video (or CapCut) + Claude Desktop  ·  **Time:** 80 min  ·  **Slides:** 127–133
 
 **Lab folder:** labs/lab-05-edit-review-and-refine-in-lahlah-video/ — assets/mock-clips/S01-SH01.mp4, assets/mock-clips/S02-SH01.mp4, assets/mock-clips/S03-SH01.mp4, assets/mock-clips/S04-SH01.mp4, assets/mock-clips/S05-SH01.mp4, assets/mock-clips/S06-SH01.mp4, assets/mock-clips/music-bed.mp3, assets/mock-clips/lahlah-edit.json, assets/mock-clips/captions.srt, assets/voice-commands.pdf, assets/story-review-template.pdf, assets/qc-checklist.pdf, assets/fix-log-template.csv, assets/sample/qc-report.pdf
 
 ![Figure](courseware/assets/lg/lab-05-workflow.png)
 
-Figure — Lab 5 workflow (slide 127)
+Figure — Lab 5 workflow (slide 128)
 
 **Why each step matters**
 
@@ -1702,7 +1717,7 @@ Episode 1 is made, reviewed and fixed.
 
 ## Topic 3 — Workflow Optimisation, Industry Compliance and Emerging Video Technologies
 
-Slides 134–164 · **LO3:** Develop remedial actions to ensure industry compliance and facilitate the adoption of new technologies in visual editing.
+Slides 135–165 · **LO3:** Develop remedial actions to ensure industry compliance and facilitate the adoption of new technologies in visual editing.
 
 **Knowledge:** Industry quality standards; Technologies that improve efficiency and quality of video edits
 
@@ -1848,13 +1863,13 @@ Tip: The last step is what makes a studio better: fix the process, not just the 
 
 **You'll produce:** kopi-compliance-review skill installed; a compliance report for EP01_v2; a remedial action plan; EP01_v3
 
-**Agent:** Claude Desktop — your own skill: kopi-compliance-review  ·  **Time:** 80 min  ·  **Slides:** 143–148
+**Agent:** Claude Desktop — your own skill: kopi-compliance-review  ·  **Time:** 80 min  ·  **Slides:** 144–149
 
 **Lab folder:** labs/lab-06-compliance-skill-and-remedial-actions/ — assets/skills/kopi-compliance-review.zip, assets/standards.pdf, assets/episode-01-v2-notes.pdf, assets/remedial-action-template.csv, assets/sample/compliance-report.pdf
 
 ![Figure](courseware/assets/lg/lab-06-workflow.png)
 
-Figure — Lab 6 workflow (slide 144)
+Figure — Lab 6 workflow (slide 145)
 
 **Why each step matters**
 
@@ -1976,13 +1991,13 @@ Track these weekly during the pilot. Decide with numbers.
 
 **You'll produce:** Project "Capstone – [FILM TITLE]"; your film exported as EP02_v1.mp4; a private or draft upload with the AI label on; an adoption plan
 
-**Agent:** Claude Desktop + Higgsfield + LahLah Video — all skills, platform-publish  ·  **Time:** 70 min  ·  **Slides:** 153–159
+**Agent:** Claude Desktop + Higgsfield + LahLah Video — all skills, platform-publish  ·  **Time:** 70 min  ·  **Slides:** 154–160
 
 **Lab folder:** labs/lab-07-mini-capstone-your-own-short-film/ — assets/short-film-brief-template.pdf, assets/project-capstone-setup.pdf, assets/publish-checklist.pdf, assets/adoption-plan-template.pdf, assets/sample/short-film-brief.pdf, assets/sample/upload-plan.pdf, assets/sample/adoption-plan.pdf, assets/optional/episode-02-brief.pdf
 
 ![Figure](courseware/assets/lg/lab-07-workflow.png)
 
-Figure — Lab 7 workflow (slide 154)
+Figure — Lab 7 workflow (slide 155)
 
 **Why each step matters**
 
